@@ -315,11 +315,11 @@ proxy-groups:
   - CF官方优选14
   - CF官方优选15
 rules:
-- DOMAIN-SUFFIX,cn,🎯 全球直连
-- DOMAIN-SUFFIX,cn.com,🎯 全球直连
-- DOMAIN,localhost,🎯 全球直连
-- IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
-- IP-CIDR,10.0.0.0/8,🎯 全球直连,no-resolve
-- IP-CIDR,172.16.0.0/12,🎯 全球直连,no-resolve
-- GEOIP,CN,🎯 全球直连
+- DOMAIN-SUFFIX,cn,DIRECT
+- DOMAIN-SUFFIX,cn.com,DIRECT
+- DOMAIN,localhost,DIRECT
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- GEOIP,CN,DIRECT
 - MATCH,🚀 节点选择
